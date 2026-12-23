@@ -1,26 +1,26 @@
 class Arix < Formula
   desc "Development and distribution tooling for ArixPHP"
   homepage "https://github.com/arixphp/cli"
-  version "0.4.7"
+  version "0.4.8"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/arixphp/cli/releases/download/0.4.7/arix-0.4.7-macos-arm64.tar.gz"
-      sha256 "764e4907fdb894932c491548d51e75863fae30f1abff271c96fe236653d20f38"
+      url "https://github.com/arixphp/cli/releases/download/0.4.8/arix-0.4.8-macos-arm64.tar.gz"
+      sha256 "b5420f5057f1a1962e45d7679cd7ffe850f7dfc115b94b2960eac4e13624ebe7"
     else
-      url "https://github.com/arixphp/cli/releases/download/0.4.7/arix-0.4.7-macos-x64.tar.gz"
-      sha256 "7fa379d0fed9ce8458c5bd869645368a49b259a0410006306ebdbf3a6ef60ee6"
+      url "https://github.com/arixphp/cli/releases/download/0.4.8/arix-0.4.8-macos-x64.tar.gz"
+      sha256 "de2a30d5a3c6ea38245f6018078a0a9de9c769ce2e45975011ea3c1346ae0c15"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/arixphp/cli/releases/download/0.4.7/arix-0.4.7-linux-arm64.tar.gz"
-      sha256 "c13d96974618a3eeb5862ea60eeeecd5d07d417fb11ffa5a0766c4f202cfe119"
+      url "https://github.com/arixphp/cli/releases/download/0.4.8/arix-0.4.8-linux-arm64.tar.gz"
+      sha256 "be2f72849d082f38683a4ee4ff26a7e4f9b62839053176da369364704511dadd"
     else
-      url "https://github.com/arixphp/cli/releases/download/0.4.7/arix-0.4.7-linux-x64.tar.gz"
-      sha256 "6696d63c7110fd965dd795434e9f44f457f37d4f114c4e2ea77e65e9e8b4f503"
+      url "https://github.com/arixphp/cli/releases/download/0.4.8/arix-0.4.8-linux-x64.tar.gz"
+      sha256 "340def44997e3c3ea1752263d6be5d4f42db3d9063e05bb90b0ac51c2c92a2e8"
     end
   end
 
